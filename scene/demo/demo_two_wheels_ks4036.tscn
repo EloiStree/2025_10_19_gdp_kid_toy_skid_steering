@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b2mrj0m8g7deq"]
 
 [ext_resource type="Texture2D" uid="uid://bdegcyl24msbd" path="res://addons/2025_10_19_gdp_kid_toy_skid_steering/assets/3D/blender_grid.jpg" id="1_d7ggw"]
-[ext_resource type="PackedScene" uid="uid://djo2vxcmhpqwt" path="res://addons/2025_10_19_gdp_kid_toy_skid_steering/scene/element/drop/toy_car_two_wheel_ks_4036_character_with_input.tscn" id="2_d7ggw"]
+[ext_resource type="PackedScene" uid="uid://djo2vxcmhpqwt" path="res://addons/2025_10_19_gdp_kid_toy_skid_steering/scene/prefab/drop/prefab_toy_car_two_wheel_ks_4036_character_with_input.tscn" id="2_d7ggw"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_i5anp"]
 
@@ -28,8 +28,5 @@ shape = SubResource("WorldBoundaryShape3D_eih0p")
 transform = Transform3D(1, 0, 0, 0, 0.9259102, 0.3777438, 0, -0.3777438, 0.9259102, 0, 0.06537485, 0.12866215)
 
 [node name="OmniLight3D" type="OmniLight3D" parent="ToyCarTwoWheelKs4036CharacterWithKeyboard/ToyCarTwoWheelKs4036Character/Camera3D" unique_id=1328795183]
-
-[node name="XRNode3DLeft" type="XRNode3D" parent="." unique_id=1758324322]
-unique_name_in_owner = true
 
 [editable path="ToyCarTwoWheelKs4036CharacterWithKeyboard"]

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://wxqepdsewlpy"]
 
 [ext_resource type="Script" uid="uid://bma4sh5lekwu5" path="res://addons/2025_10_19_gdp_kid_toy_skid_steering/scripts/skid_car_default_input.gd" id="1_ls438"]
-[ext_resource type="PackedScene" uid="uid://dcwvhbrml7od6" path="res://addons/2025_10_19_gdp_kid_toy_skid_steering/scene/element/drop/toy_car_four_wheel_with_character.tscn" id="2_4jfu4"]
+[ext_resource type="PackedScene" uid="uid://dcwvhbrml7od6" path="res://addons/2025_10_19_gdp_kid_toy_skid_steering/scene/prefab/drop/prefab_toy_car_four_wheel_with_character.tscn" id="2_4jfu4"]
 
 [node name="ToyCarFourWheelWithCharacteAndKeys" type="Node3D" unique_id=1670154158]
 

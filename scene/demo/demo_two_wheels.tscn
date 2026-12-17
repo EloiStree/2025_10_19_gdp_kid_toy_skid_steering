@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b3i728kw1icgc"]
 
 [ext_resource type="Texture2D" uid="uid://bdegcyl24msbd" path="res://addons/2025_10_19_gdp_kid_toy_skid_steering/assets/3D/blender_grid.jpg" id="1_m0mny"]
-[ext_resource type="PackedScene" uid="uid://h2a7u7vj3wtw" path="res://addons/2025_10_19_gdp_kid_toy_skid_steering/scene/element/drop/toy_car_two_wheel_character_with_keyboard.tscn" id="2_cahgo"]
+[ext_resource type="PackedScene" uid="uid://h2a7u7vj3wtw" path="res://addons/2025_10_19_gdp_kid_toy_skid_steering/scene/prefab/drop/prefab_toy_car_two_wheel_character_with_keyboard.tscn" id="2_cahgo"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_i5anp"]
 

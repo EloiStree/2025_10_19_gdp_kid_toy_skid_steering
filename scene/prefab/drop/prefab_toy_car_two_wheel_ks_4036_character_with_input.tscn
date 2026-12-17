@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://bma4sh5lekwu5" path="res://addons/2025_10_19_gdp_kid_toy_skid_steering/scripts/skid_car_default_input.gd" id="1_bq7k2"]
 [ext_resource type="Script" uid="uid://cfvowit3xpg72" path="res://addons/2025_10_19_gdp_kid_toy_skid_steering/scripts/skid_car_default_input_map.gd" id="2_bdnu1"]
 [ext_resource type="Script" uid="uid://e48b84xs2hs2" path="res://addons/2025_10_19_gdp_kid_toy_skid_steering/scripts/skid_car_default_input_map_float.gd" id="3_3tnku"]
-[ext_resource type="PackedScene" uid="uid://dqrkjiiar83v2" path="res://addons/2025_10_19_gdp_kid_toy_skid_steering/scene/element/drop/toy_car_two_wheel_ks_4036_character.tscn" id="4_7b1uu"]
+[ext_resource type="PackedScene" uid="uid://dqrkjiiar83v2" path="res://addons/2025_10_19_gdp_kid_toy_skid_steering/scene/prefab/drop/prefab_toy_car_two_wheel_ks_4036_character.tscn" id="4_7b1uu"]
 
 [node name="ToyCarTwoWheelKs4036CharacterWithKeyboard" type="Node3D" unique_id=1691292896]
 
