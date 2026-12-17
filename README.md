@@ -1,3 +1,9 @@
+
+Add to a project
+```
+git submodule add https://github.com/EloiStree/2025_10_19_gdp_kid_toy_skid_steering.git addons/2025_10_19_gdp_kid_toy_skid_steering
+```
+
 # 2025_10_19_gdp_kid_toy_skid_steering
 
 I fell on the live stream of Kevin and loved the design of the SMARS Q. So let's make a 3D Godot version of it.
